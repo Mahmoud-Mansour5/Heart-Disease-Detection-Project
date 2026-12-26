@@ -1,8 +1,17 @@
 #  🩵 Heart Disease Detection System
 
+![Heart disease detection](preview-heart.png)
+
 A hybrid AI system for heart disease risk prediction combining a **Rule-Based Expert System** (Experta) and a **Machine Learning Model** (Decision Tree Classifier).
 
 ---
+
+### What the data says
+
+| Correlation heatmap | Feature importance |
+| --- | --- |
+| <img src="notebooks/correlation_heatmap.png" width="420"> | <img src="notebooks/feature_importance.png" width="420"> |
+
 
 ## 📁 Project Structure
 
@@ -36,7 +45,7 @@ Heart_Disease_Detection/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/Heart_Disease_Detection.git
+git clone https://github.com/Mahmoud-Mansour5/Heart-Disease-Detection-Project.git
 cd Heart_Disease_Detection
 ```
 
